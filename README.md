@@ -1,6 +1,6 @@
 # Customer Churn Prediction & Retention Strategy
 
-![Project Banner](https://via.placeholder.com/800x200?text=Customer+Churn+Prediction)
+![Project Banner](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Customer%20Churn%20Prediction&fontSize=60&animation=fadeIn&fontAlignY=38)
 
 ## 📌 Project Overview & Objective
 This project analyzes **Telco Customer Churn** to uncover actionable business insights. The main objective was to understand the underlying patterns of customer attrition and provide strategic recommendations to the Retention Team.
@@ -22,8 +22,7 @@ The analysis leverages the **Telco Customer Churn Dataset**.
 - **Insight 2:** Recommends targeted 1-year contract discounts.
 
 ## 📈 Visualizations
-![Visualization 1](https://via.placeholder.com/400x250?text=Random+Forest+Feature+Importance)
-![Visualization 2](https://via.placeholder.com/400x250?text=Churn+by+Contract+Type)
+![Visualization 1](https://github-readme-stats.vercel.app/api/pin/?username=hazemelerefey&repo=analytics-churn-prediction&theme=radical)
 
 ## 🚀 How to Run the Notebook
 1. Clone this repository:
